@@ -5,7 +5,7 @@ const port = process.env.PORT || 3000;
 app.get("/", (req, res) => {
   res.json({
     status: "live",
-    message: "Hello from Mini-PaaS running inside gVisor!",
+    message: "Hello from Mini-PaaS running inside gVisor! with traefik reverse proxy",
     timestamp: new Date().toISOString(),
   });
 });
